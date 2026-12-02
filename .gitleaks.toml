@@ -1,0 +1,12 @@
+title = "BSC repo Gitleaks config (SEC-66 gate template)"
+
+[extend]
+useDefault = true
+
+# Chi MOT bang [allowlist]. Dang [[allowlists]] bi gitleaks 8.24.3 bo qua (cong CI se khong ap dung).
+# Chi them muc hep, co ly do. Khong allowlist ca thu muc du lieu/tai lieu de che khoa that.
+[allowlist]
+description = "Python bytecode cache only"
+paths = [
+    '''.*__pycache__/.*''',
+]
